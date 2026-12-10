@@ -1,7 +1,8 @@
 ### Passionate about building beautiful, functional software
 
--  I’m currently learning OS & Bioinformatics
-- with a focus on Microkernels
+- **Systems:** Diving deep into Operating Systems, with a focus on **microkernel architecture**.
+- **AI & Data:** Exploring **Artificial Intelligence**, **Big Data**, and how large-scale models are trained and secured.
+
 <br>
 <div align="center">
   <a href="m.rastegar.contact@gmail.com">
